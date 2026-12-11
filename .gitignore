@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated output
+saida*.txt
+*.log
+
+# Large test files
+grafos_teste/caso_teste_medio_*.txt
+
+# Delivery packages
+*.zip
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
